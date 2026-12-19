@@ -8,7 +8,208 @@ body {
     Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  background-color: #fafafa;
-  color: #212121;
   line-height: 1.5;
+  color: #212121;
+  background-color: #fafafa
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin: 0;
+}
+
+ul,
+ol {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* task-1 */
+
+#categories {
+  font-size: 16px;
+  letter-spacing: 0.04em;
+  background-color: #fff;
+  color: #2e2f42;
+  width: 440px;
+  border-radius: 8px;
+  padding: 24px;
+}
+
+.item {
+  border-radius: 8px;
+  padding: 16px;
+  background-color: #f6f6fe;
+
+}
+
+.item:not(:last-child) {
+  margin-bottom: 24px
+}
+
+.item>h2 {
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 1.33;
+  margin-bottom: 16px;
+}
+
+.item>ul>li {
+  border: 1px solid #808080;
+  border-radius: 4px;
+  padding-top: 7px;
+  padding-bottom: 7px;
+  padding-left: 15px;
+}
+
+.item>ul>li:not(:last-child) {
+  margin-bottom: 8px;
+}
+
+/* task-2 */
+
+.gallery {
+  width: 1440px;
+  background: #fff;
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 24px;
+  row-gap: 48px;
+  align-items: center;
+  justify-content: center;
+  padding: 100px 156px;
+}
+
+.gallery>li {
+  width: 360px;
+  height: 300px;
+}
+
+/* task-3 */
+
+
+.wrapper-task-3 {
+  width: 408px;
+  background: #fff;
+  border-radius: 8px;
+  padding: 24px;
+}
+
+#name-input {
+  width: 360px;
+  height: 40px;
+  border: 1px solid #808080;
+  border-radius: 4px;
+  margin-bottom: 16px;
+  padding: 8px 16px;
+}
+
+#name-input::placeholder {
+  font-size: 16px;
+  letter-spacing: 0.04em;
+  color: #2e2f42;
+
+}
+
+#name-output,
+h1 {
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 1.33;
+  letter-spacing: 0.04em;
+  color: #2e2f42;
+}
+
+/* task-4 */
+
+.login-form {
+  border-radius: 8px;
+  padding: 24px;
+  width: 408px;
+  background-color: #fff;
+}
+
+.login-form>label {
+  font-size: 16px;
+  color: #2e2f42;
+}
+
+.login-form>label>input {
+  width: 360px;
+  height: 40px;
+  border: 1px solid #808080;
+  border-radius: 4px;
+  margin: 8px 0;
+  outline: none;
+
+  font-size: 16px;
+  letter-spacing: 0.04em;
+  color: #2e2f42;
+  padding: 8px 16px;
+}
+
+.login-form>label>input:hover {
+  border-color: #000;
+}
+
+.login-form>label>input:active {
+  border-color: #808080;
+}
+
+.login-form>button {
+  margin-top: 16px;
+  border-radius: 8px;
+  padding: 8px 16px;
+  width: 86px;
+  height: 40px;
+  background-color: #4e75ff;
+  font-weight: 500;
+  font-size: 16px;
+  letter-spacing: 0.04em;
+  color: #fff;
+
+  transition: 300ms ease-out;
+  transition-property: background-color;
+}
+
+.login-form>button:hover,
+.login-form>button:focus {
+  background-color: #6c8cff;
+}
+
+/* task-5 */
+.widget {
+  border-radius: 8px;
+  padding: 100px 88px;
+  width: 345px;
+  background-color: #fff;
+  color: #2e2f42;
+  font-size: 16px;
+  text-align: center;
+}
+
+.widget>p {
+  margin-bottom: 16px;
+}
+
+.change-color {
+  border-radius: 8px;
+  padding: 8px 16px;
+  width: 148px;
+  height: 40px;
+  background-color: #4e75ff;
+  font-weight: 500;
+  color: #fff;
 }

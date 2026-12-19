@@ -29,8 +29,16 @@ const images = [
 
 const list = document.querySelector('.gallery');
 
+// images.forEach(img => {
+//   const newItem = document.createElement('li');
+//   list.append(newItem);
+//   newItem.innerHTML = `<img src='${img.url}' alt='${img.alt}'>`;
+// });
+
+let stringToInsert = '';
+
 images.forEach(img => {
-  const newItem = document.createElement('li');
-  list.append(newItem);
-  newItem.innerHTML = `<img src='${img.url}' alt=${img.alt}>`;
+  stringToInsert += `<li><img src='${img.url}' alt='${img.alt}'></li>`;
 });
+
+list.insertAdjacentHTML('afterbegin', stringToInsert);

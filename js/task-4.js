@@ -18,7 +18,6 @@ form.addEventListener('submit', event => {
   } else {
     const collectedData = Object.fromEntries(formData);
     console.log(collectedData);
+    form.reset();
   }
-
-  form.reset();
 });
